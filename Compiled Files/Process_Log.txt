@@ -1,0 +1,337 @@
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_animations.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_common.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_dialogs.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_factions.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_game_menus.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_ground_types.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_items.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_item_modifiers.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_map_icons.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_meshes.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_mission_templates.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_mission_types.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_music.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_operations.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_particle_systems.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_parties.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_postfx.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_presentations.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_quests.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_scenes.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_scene_props.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_skills.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_skins.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_sounds.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_strings.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_tableau_materials.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_terrain_types.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_triggers.py
+..\Source\Source - Floris Gameplay Mod Pack\header files\header_troops.py
+       29 file(s) copied.
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_animations.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_factions.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_info_pages.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_items.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_items_old.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_map_icons.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_menus.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_meshes.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_mission_templates.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_music.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_particle_systems.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_parties.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_party_templates.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_postfx.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_postfx_params.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_presentations.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_quests.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_scenes.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_scene_props.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_scripts.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_skills.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_sounds.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_strings.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_tableau_materials.py
+..\Source\Source - Floris Gameplay Mod Pack\ID files\ID_troops.py
+       25 file(s) copied.
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_animations.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_common.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_dialogs.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_factions.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_game_menus.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_global_variables.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_global_variables_unused.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_info_pages.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_init.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_items.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_line_correction.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_map_icons.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_meshes.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_mission_tmps.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_music.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_operations.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_particle_sys.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_parties.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_party_tmps.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_postfx.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_presentations.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_quests.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_scenes.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_scene_props.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_scripts.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_simple_triggers.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_skills.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_skins.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_sounds.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_strings.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_tableau_materials.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_tags_unused.py
+..\Source\Source - Floris Gameplay Mod Pack\process files\process_troops.py
+       33 file(s) copied.
+        1 file(s) copied.
+..\Files\Other Files\Gameplay\game_variables.txt
+..\Files\Other Files\Gameplay\main.bmp
+..\Files\Other Files\Gameplay\map.txt
+..\Files\Other Files\Gameplay\module.ini
+        4 file(s) copied.
+..\Source\Source - Native Warband\Data\Flora_kinds.py
+..\Source\Source - Native Warband\Data\Ground_specs.py
+..\Source\Source - Native Warband\Data\ground_spec_codes.h
+..\Source\Source - Native Warband\Data\Skyboxes.py
+        4 file(s) copied.
+        1 file(s) copied.
+        1 file(s) copied.
+..\Source\Source - Floris Expanded Mod Pack\Module\module_animations.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_constants.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_dialogs.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_factions.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_game_menus.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_info_pages.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_items.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_map_icons.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_meshes.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_mission_templates.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_music.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_my_mod_set.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_particle_systems.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_parties.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_party_templates.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_postfx.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_presentations.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_quests.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_scenes.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_scene_props.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_scripts.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_simple_triggers.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_skills.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_skins.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_sounds.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_strings.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_tableau_materials.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_triggers.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_troops.py
+..\Source\Source - Floris Expanded Mod Pack\Module\module_variables.py
+       30 file(s) copied.
+..\Source\Source - Floris Gameplay Mod Pack\Variables\variables.txt
+        1 file(s) copied.
+..\Source\Source - Floris Gameplay Mod Pack\Other Files\dircreate.py
+..\Source\Source - Floris Gameplay Mod Pack\Other Files\other_files.py
+..\Source\Source - Floris Gameplay Mod Pack\Other Files\other_files_custom.py
+        3 file(s) copied.
+..\Module Info\info.py
+        1 file(s) copied.
+..\Source\Files for Batch\dircreate_custom.py
+..\Source\Files for Batch\process_init.py
+        2 file(s) copied.
+        1 file(s) copied.
+..\Source\Modmerger\modmerger.py
+..\Source\Modmerger\modmerger_header.py
+..\Source\Modmerger\modmerger_installer.py
+..\Source\Modmerger\modmerger_options.py
+..\Source\Modmerger\util_animations.py
+..\Source\Modmerger\util_common.py
+..\Source\Modmerger\util_presentations.py
+..\Source\Modmerger\util_scripts.py
+..\Source\Modmerger\util_wrappers.py
+..\Source\Modmerger\xgm_mod_options.py
+..\Source\Modmerger\xgm_mod_options_header.py
+..\Source\Modmerger\xgm_mod_options_presentations.py
+       12 file(s) copied.
+..\Source\Source Kits\Character Creation\ccp_constants.py
+..\Source\Source Kits\Character Creation\ccp_meshes.py
+..\Source\Source Kits\Character Creation\ccp_presentations.py
+..\Source\Source Kits\Character Creation\ccp_scripts.py
+..\Source\Source Kits\Character Creation\ccp_simple_triggers.py
+..\Source\Source Kits\Character Creation\ccp_strings.py
+        6 file(s) copied.
+..\Source\Source Kits\Companions Overview\companions_constants.py
+..\Source\Source Kits\Companions Overview\companions_game_menus.py
+..\Source\Source Kits\Companions Overview\companions_meshes.py
+..\Source\Source Kits\Companions Overview\companions_presentations.py
+..\Source\Source Kits\Companions Overview\companions_scripts.py
+..\Source\Source Kits\Companions Overview\companions_strings.py
+        6 file(s) copied.
+..\Source\Source Kits\Dynamic Arrays\array_scripts.py
+..\Source\Source Kits\Dynamic Arrays\array_simple_triggers.py
+        2 file(s) copied.
+..\Source\Source Kits\Freelancer\freelancer_constants.py
+..\Source\Source Kits\Freelancer\freelancer_dialogs.py
+..\Source\Source Kits\Freelancer\freelancer_game_menus.py
+..\Source\Source Kits\Freelancer\freelancer_meshes.py
+..\Source\Source Kits\Freelancer\freelancer_mission_templates.py
+..\Source\Source Kits\Freelancer\freelancer_parties.py
+..\Source\Source Kits\Freelancer\freelancer_presentations.py
+..\Source\Source Kits\Freelancer\freelancer_quests.py
+..\Source\Source Kits\Freelancer\freelancer_scripts.py
+..\Source\Source Kits\Freelancer\freelancer_simple_triggers.py
+..\Source\Source Kits\Freelancer\freelancer_triggers.py
+       11 file(s) copied.
+..\Source\Source Kits\Formations\formAI_constants.py
+..\Source\Source Kits\Formations\formAI_mission_templates.py
+..\Source\Source Kits\Formations\formAI_scripts.py
+..\Source\Source Kits\Formations\formations_constants.py
+..\Source\Source Kits\Formations\formations_mission_templates.py
+..\Source\Source Kits\Formations\formations_presentations.py
+..\Source\Source Kits\Formations\formations_scripts.py
+        7 file(s) copied.
+..\Source\Source Kits\Kingdom Management Tools\gpu_constants.py
+..\Source\Source Kits\Kingdom Management Tools\gpu_scripts.py
+..\Source\Source Kits\Kingdom Management Tools\gpu_strings.py
+..\Source\Source Kits\Kingdom Management Tools\kmt_constants.py
+..\Source\Source Kits\Kingdom Management Tools\kmt_meshes.py
+..\Source\Source Kits\Kingdom Management Tools\kmt_presentations.py
+..\Source\Source Kits\Kingdom Management Tools\kmt_scripts.py
+..\Source\Source Kits\Kingdom Management Tools\kmt_strings.py
+        8 file(s) copied.
+..\Source\Source Kits\Tournament Enhancements\tournament_constants.py
+..\Source\Source Kits\Tournament Enhancements\tournament_dialogs.py
+..\Source\Source Kits\Tournament Enhancements\tournament_game_menus.py
+..\Source\Source Kits\Tournament Enhancements\tournament_items.py
+..\Source\Source Kits\Tournament Enhancements\tournament_meshes.py
+..\Source\Source Kits\Tournament Enhancements\tournament_mission_templates.py
+..\Source\Source Kits\Tournament Enhancements\tournament_presentations.py
+..\Source\Source Kits\Tournament Enhancements\tournament_quests.py
+..\Source\Source Kits\Tournament Enhancements\tournament_scenes.py
+..\Source\Source Kits\Tournament Enhancements\tournament_scripts.py
+..\Source\Source Kits\Tournament Enhancements\tournament_simple_triggers.py
+..\Source\Source Kits\Tournament Enhancements\tournament_strings.py
+       12 file(s) copied.
+..\Source\Source Kits\Prebattle OD\native_bugfix_scripts.py
+..\Source\Source Kits\Prebattle OD\pbod_animations.py
+..\Source\Source Kits\Prebattle OD\pbod_constants.py
+..\Source\Source Kits\Prebattle OD\pbod_game_menus.py
+..\Source\Source Kits\Prebattle OD\pbod_info_pages.py
+..\Source\Source Kits\Prebattle OD\pbod_meshes.py
+..\Source\Source Kits\Prebattle OD\pbod_mission_templates.py
+..\Source\Source Kits\Prebattle OD\pbod_presentations.py
+..\Source\Source Kits\Prebattle OD\pbod_scripts.py
+..\Source\Source Kits\Prebattle OD\pbod_strings.py
+       10 file(s) copied.
+..\Source\Source Kits\Outposts\outposts_constants.py
+..\Source\Source Kits\Outposts\outposts_dialogs.py
+..\Source\Source Kits\Outposts\outposts_game_menus.py
+..\Source\Source Kits\Outposts\outposts_mission_templates.py
+..\Source\Source Kits\Outposts\outposts_parties.py
+..\Source\Source Kits\Outposts\outposts_scenes.py
+..\Source\Source Kits\Outposts\outposts_scripts.py
+..\Source\Source Kits\Outposts\outposts_troops.py
+        8 file(s) copied.
+..\Source\Source - Floris Gameplay Mod Pack\Module\gameplay_scripts.py
+..\Source\Source - Floris Gameplay Mod Pack\Module\modmerger_options.py
+..\Source\Source - Floris Gameplay Mod Pack\Module\module_animations.py
+..\Source\Source - Floris Gameplay Mod Pack\Module\module_items.py
+..\Source\Source - Floris Gameplay Mod Pack\Module\module_music.py
+..\Source\Source - Floris Gameplay Mod Pack\Module\module_scenes.py
+..\Source\Source - Floris Gameplay Mod Pack\Module\module_sounds.py
+..\Source\Source - Floris Gameplay Mod Pack\Module\module_troops.py
+        8 file(s) copied.
+.\header_animations.py
+.\header_common.py
+.\header_dialogs.py
+.\header_factions.py
+.\header_game_menus.py
+.\header_ground_types.py
+.\header_items.py
+.\header_item_modifiers.py
+.\header_map_icons.py
+.\header_meshes.py
+.\header_mission_templates.py
+.\header_mission_types.py
+.\header_music.py
+.\header_operations.py
+.\header_particle_systems.py
+.\header_parties.py
+.\header_postfx.py
+.\header_presentations.py
+.\header_quests.py
+.\header_scenes.py
+.\header_scene_props.py
+.\header_skills.py
+.\header_skins.py
+.\header_sounds.py
+.\header_strings.py
+.\header_tableau_materials.py
+.\header_terrain_types.py
+.\header_triggers.py
+.\header_troops.py
+       29 file(s) copied.
+.\ID_animations.py
+.\ID_factions.py
+.\ID_info_pages.py
+.\ID_items.py
+.\ID_items_old.py
+.\ID_map_icons.py
+.\ID_menus.py
+.\ID_meshes.py
+.\ID_mission_templates.py
+.\ID_music.py
+.\ID_particle_systems.py
+.\ID_parties.py
+.\ID_party_templates.py
+.\ID_postfx.py
+.\ID_postfx_params.py
+.\ID_presentations.py
+.\ID_quests.py
+.\ID_scenes.py
+.\ID_scene_props.py
+.\ID_scripts.py
+.\ID_skills.py
+.\ID_sounds.py
+.\ID_strings.py
+.\ID_tableau_materials.py
+.\ID_troops.py
+       25 file(s) copied.
+.\process_animations.py
+.\process_common.py
+.\process_dialogs.py
+.\process_factions.py
+.\process_game_menus.py
+.\process_global_variables.py
+.\process_global_variables_unused.py
+.\process_info_pages.py
+.\process_init.py
+.\process_items.py
+.\process_line_correction.py
+.\process_map_icons.py
+.\process_meshes.py
+.\process_mission_tmps.py
+.\process_music.py
+.\process_operations.py
+.\process_particle_sys.py
+.\process_parties.py
+.\process_party_tmps.py
+.\process_postfx.py
+.\process_presentations.py
+.\process_quests.py
+.\process_scenes.py
+.\process_scene_props.py
+.\process_scripts.py
+.\process_simple_triggers.py
+.\process_skills.py
+.\process_skins.py
+.\process_sounds.py
+.\process_strings.py
+.\process_tableau_materials.py
+.\process_tags_unused.py
+.\process_troops.py
+       33 file(s) copied.
